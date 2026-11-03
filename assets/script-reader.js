@@ -57,7 +57,7 @@ import { matchesReaderText } from './reader-search.mjs';
   }
 
   async function json(path) {
-    const response = await fetch(path, { credentials: "same-origin" });
+    const response = await fetch(path, { credentials: "same-origin", cache: "no-cache" });
     if (!response.ok) throw new Error(`Could not load the script (${response.status}).`);
     return response.json();
   }
