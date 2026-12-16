@@ -51,7 +51,7 @@ import { matchesReaderText } from './reader-search.mjs';
     if (label) {
       label.textContent = unavailable
         ? "George Henry Shaft did not translate this script"
-        : "Display George Henry Shaft for comparison";
+        : "Compare with George Henry Shaft";
     }
     $("georgeHenryShaftErrorsRow").hidden = !state.showShaft || unavailable;
   }

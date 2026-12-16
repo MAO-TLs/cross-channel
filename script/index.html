@@ -11,18 +11,20 @@
   <link rel="stylesheet" href="../assets/mao-reader-template.css?v=20260824-5">
   <link rel="stylesheet" href="../assets/site.css?v=20260827-8">
   <link rel="stylesheet" href="../assets/wordmark.css?v=20261030" />
+  <link rel="stylesheet" href="../publication-v2.css" />
+  <script defer src="../assets/audit-menu.js"></script>
 </head>
 <body>
   <main class="reader-page mao-reader-shell">
     <header class="reader-header">
       <nav class="nav shell" aria-label="Primary navigation">
         <a class="wordmark" href="https://mao-tls.github.io/">MAO Translations</a>
-        <div class="nav-links"><a href="../">Release</a><a href="./" aria-current="page">Script</a><a href="../audit-ghs/">Audit (GHS)</a><a href="../audit-on-cross-channel/">Audit (On Cross Channel)</a><a href="https://github.com/MAO-TLs/cross-channel">GitHub</a></div>
+        <div class="nav-links"><a href="../">Release</a><a href="./" aria-current="page">Script</a><details class="audit-menu"><summary>Audit</summary><div><a href="../audit-ghs/">George Henry Shaft</a><a href="../audit-on-cross-channel/">On Cross Channel</a></div></details><a href="https://github.com/MAO-TLs/cross-channel">GitHub</a></div>
       </nav>
       <div class="reader-intro shell">
-        <p class="eyebrow">Script version v2.1.1</p>
+        <p class="eyebrow">CROSS†CHANNEL · Script version v2.1.1</p>
         <h1>Script browser</h1>
-        <p>Read the complete Japanese and MAO English script side by side.</p>
+        <label class="reader-help"><input type="checkbox" aria-controls="reader-guide" />Reader help</label><p id="reader-guide">Read the complete Japanese and MAO English script side by side.</p>
       </div>
     </header>
     <section class="reader-shell shell" id="readerApp" aria-labelledby="browserHeading">
@@ -32,8 +34,8 @@
         <fieldset class="search-scope"><legend>Search scope</legend><div class="scope-options"><label><input id="scopeCurrent" type="radio" name="search-scope" value="script" checked><span>Current script</span></label><label><input id="scopeAll" type="radio" name="search-scope" value="corpus"><span>All scripts</span></label></div></fieldset>
         <div class="control"><label for="searchInput" id="searchLabel">Search</label><input id="searchInput" type="search" placeholder="English, Japanese, speaker, ref…" autocomplete="off" spellcheck="false"></div>
         <div class="result-count" id="searchSummary" role="status" aria-live="polite">Loading 54,316 lines…</div>
-        <label class="comparison-toggle"><input id="showGeorgeHenryShaft" type="checkbox"><span id="showGeorgeHenryShaftLabel">Display George Henry Shaft for comparison</span></label>
-        <div class="comparison-errors-row" id="georgeHenryShaftErrorsRow" hidden><label class="comparison-toggle comparison-toggle-errors"><input id="showGeorgeHenryShaftErrors" type="checkbox"><span>Display George Henry Shaft errors</span></label><span class="comparison-errors-status">5,581 recorded errors</span></div>
+        <label class="comparison-toggle"><input id="showGeorgeHenryShaft" type="checkbox"><span id="showGeorgeHenryShaftLabel">Compare with George Henry Shaft</span></label>
+        <div class="comparison-errors-row" id="georgeHenryShaftErrorsRow" hidden><label class="comparison-toggle comparison-toggle-errors"><input id="showGeorgeHenryShaftErrors" type="checkbox"><span>Show errors</span></label><span class="comparison-errors-status">5,581 recorded errors</span></div>
       </div>
 
       <div id="currentScriptView">

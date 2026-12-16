@@ -24,8 +24,8 @@ test('release metadata links to the existing installation section', () => {
 
 test('GHS audit and monograph retain distinct navigation and routes', () => {
   const home = read('index.html');
-  assert.ok(home.includes('Audit (GHS)'));
-  assert.ok(home.includes('Audit (On Cross Channel)'));
+  assert.ok(home.includes('<summary>Audit</summary>') && home.includes('>George Henry Shaft</a>'));
+  assert.ok(home.includes('>On Cross Channel</a>'));
   assert.ok(home.includes('audit-ghs/'));
   assert.ok(home.includes('audit-on-cross-channel/'));
   assert.ok(read('assets/script-reader.js').includes('audit.href = "../audit-ghs/"'));
