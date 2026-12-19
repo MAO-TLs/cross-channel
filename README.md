@@ -31,4 +31,4 @@ Requires an unmodified Japanese Final Complete 1.0 installation and Python 3. Al
 
 - Project Lead: MAO
 - Translator: GPT-6 Astra
-- Special Thanks: gambs
+- Special Thanks: The People
