@@ -31,3 +31,10 @@ test('GHS audit and monograph retain distinct navigation and routes', () => {
   assert.ok(read('assets/script-reader.js').includes('audit.href = "../audit-ghs/"'));
 });
 
+
+test('release navigation stacks above the hero so Audit links receive clicks', () => {
+  const css = read('assets/site.css');
+  const layer = selector => Number(css.split(selector + ' {')[1].split('}')[0].match(/z-index:\s*(\d+)/)[1]);
+  assert.ok(layer('.hero > .nav') > layer('.hero-grid'));
+});
+
